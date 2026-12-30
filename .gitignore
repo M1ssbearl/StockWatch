@@ -1,0 +1,42 @@
+# User data and generated diagnostics
+*.ini
+*.ini.*
+*.log
+*.tmp
+*.user
+*.suo
+.env
+.env.*
+*.pfx
+*.p12
+*.key
+
+# Build products and local archives
+/dist/
+/artifacts/
+[Bb]in/
+[Oo]bj/
+*.exe
+*.dll
+*.pdb
+*.zip
+*.7z
+*.rar
+/升级备份*/
+/源码/
+/promo/
+/宣传片/
+/*.png
+*.mp3
+*.wav
+*.mp4
+*.mov
+node_modules/
+
+# IDE and OS state
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+Desktop.ini
